@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "name": "Isıl İşlem Görmüş Sucuk",
+        "image": "./datas/10seviye/IsilIslemGormusSucuk.webp",
+        "healthy": false,
+        "message": "Dur! Koruyucu maddeler ve yüksek sodyum içerir, kalp hastalıkları ve tansiyon riskini artırabilir."
+    },
+    {
+        "id": 2,
+        "name": "Çağla",
+        "image": "./datas/10seviye/Cagla.webp",
+        "healthy": true,
+        "message": "Süper! Lif ve antioksidanlar açısından zengindir, sindirimi düzenler ve bağışıklığı güçlendirir."
+    },
+    {
+        "id": 3,
+        "name": "Organik Kakaolu Kek",
+        "image": "./datas/10seviye/OrganikKakaoluKek.webp",
+        "healthy": true,
+        "message": "Tebriler! Antioksidanlar ve lif içerir, kan şekerini dengeler ve ruh halini iyileştirir."
+    },
+    {
+        "id": 4,
+        "name": "Diyet Kola",
+        "image": "./datas/10seviye/DiyetKola.webp",
+        "healthy": false,
+        "message": "Uzak dur! Yapay tatlandırıcılar içerir, uzun vadede metabolizma ve bağırsak sağlığını olumsuz etkileyebilir."
+    },
+    {
+        "id": 5,
+        "name": "Enginar",
+        "image": "./datas/10seviye/Enginar.webp",
+        "healthy": true,
+        "message": "Müthiş! Lif ve antioksidanlar açısından zengindir, karaciğer sağlığını destekler ve sindirimi düzenler."
+    },
+    {
+        "id": 6,
+        "name": "Tost Peyniri",
+        "image": "./datas/10seviye/TostPeyniri.webp",
+        "healthy": false,
+        "message": "Dikkat! Yüksek tuz ve katkı maddeleri içerir, kalp sağlığını olumsuz etkileyebilir."
+    },
+    {
+        "id": 7,
+        "name": "Fermente Sucuk",
+        "image": "./datas/10seviye/FermenteSucuk.webp",
+        "healthy": true,
+        "message": "Muhteşem! Probiyotikler içerir, bağırsak sağlığını destekler ve sindirimi kolaylaştırır."
+    },
+    {
+        "id": 8,
+        "name": "Konserve Yaprak Sarma",
+        "image": "./datas/10seviye/KonserveYaprakSarma.webp",
+        "healthy": false,
+        "message": "Hayır! Koruyucu maddeler ve yüksek sodyum içerir, sindirim ve tansiyon sorunlarına yol açabilir."
+    },
+    {
+        "id": 9,
+        "name": "Nohut Cipsi",
+        "image": "./datas/10seviye/NohutCipsi.webp",
+        "healthy": true,
+        "message": "Harika! Protein ve lif içerir, sağlıklı bir atıştırmalık seçeneğidir ve tokluk hissi sağlar."
+    },
+    {
+        "id": 10,
+        "name": "Kahve Beyazlatıcısı",
+        "image": "./datas/10seviye/KahveBeyazlaticisi.webp",
+        "healthy": false,
+        "message": "Tüketme! Trans yağ ve yapay katkı maddeleri içerir, kalp sağlığını olumsuz etkileyebilir."
+    },
+    {
+        "id": 11,
+        "name": "Zeytinyağı",
+        "image": "./datas/10seviye/Zeytinyagi.webp",
+        "healthy": true,
+        "message": "Çok iyi! Sağlıklı yağlar ve antioksidanlar içerir, kalp sağlığını destekler ve iltihaplanmayı azaltır."
+    },
+    {
+        "id": 12,
+        "name": "Ihlamur",
+        "image": "./datas/10seviye/Ihlamur.webp",
+        "healthy": true,
+        "message": "Bravo! Bağışıklığı destekler, boğazı yumuşatır."
+    },
+    {
+        "id": 13,
+        "name": "Tavuk Suyu Bulyon",
+        "image": "./datas/10seviye/TavukSuyuBulyon.webp",
+        "healthy": false,
+        "message": "Dikkat! Yüksek sodyum ve katkı maddeleri içerir, tansiyon ve böbrek sorunlarına yol açabilir."
+    },
+    {
+        "id": 14,
+        "name": "Margarin",
+        "image": "./datas/10seviye/Margarin.webp",
+        "healthy": false,
+        "message": "Hayır! Trans yağ içerir, kalp sağlığını olumsuz etkileyebilir ve kolesterolü yükseltebilir."
+    },
+    {
+        "id": 15,
+        "name": "Jelibon",
+        "image": "./datas/10seviye/Jelibon.webp",
+        "healthy": false,
+        "message": "Tüketme! Yüksek şeker ve yapay katkı maddeleri içerir, diş çürümesine ve kan şekeri dengesizliğine neden olabilir."
+    },
+    {
+        "id": 16,
+        "name": "Kaşar Peyniri",
+        "image": "./datas/10seviye/KasarPeyniri.webp",
+        "healthy": true,
+        "message": "Tebrikler! Protein ve kalsiyum açısından zengindir, kemikleri güçlendirir ve enerji verir."
+    },
+    {
+        "id": 17,
+        "name": "Burger Ekmeği",
+        "image": "./datas/10seviye/BurgerEkmegi.webp",
+        "healthy": false,
+        "message": "Uzak dur! İşlenmiş un ve katkı maddeleri içerir, sindirim ve kan şekeri sorunlarına yol açabilir."
+    },
+    {
+        "id": 18,
+        "name": "Paket Ihlamur",
+        "image": "./datas/10seviye/PaketIhlamur.webp",
+        "healthy": false,
+        "message": "Sakın! Düşük kaliteli bitkiler ve poşetin plastik kısmı (naylon/mikroplastik) sıcak suyla temas ederek zararlı bileşenler salabilir."
+    },
+    {
+        "id": 19,
+        "name": "Beyaz Peynir",
+        "image": "./datas/10seviye/BeyazPeynir.webp",
+        "healthy": true,
+        "message": "Evet! Kalsiyum ve protein içerir, kemik sağlığını korur ve tokluk hissi sağlar."
+    },
+    {
+        "id": 20,
+        "name": "Bitter Çikolata",
+        "image": "./datas/10seviye/BitterCikolata.webp",
+        "healthy": true,
+        "message": "Muhteşem! Antioksidanlar açısından zengindir, kalp sağlığını destekler ve ruh halini iyileştirir."
+    }
+]

@@ -1,0 +1,79 @@
+{
+  "name": "beslenme-oyunu",
+  "version": "1.0.0",
+  "description": "Modern ve interaktif sağlıklı beslenme eğitim oyunu - çocukların sağlıklı beslenme alışkanlıklarını geliştirmelerine yardımcı olmak için tasarlanmış Next.js tabanlı web uygulaması",
+  "keywords": [
+    "nextjs",
+    "react",
+    "typescript",
+    "game",
+    "education",
+    "nutrition",
+    "health",
+    "children",
+    "interactive",
+    "responsive"
+  ],
+  "author": {
+    "name": "Berkay Koç",
+    "email": "iletisim@berkaykoc.net",
+    "url": "https://github.com/utkuberkaykoc"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/utkuberkaykoc/beslenme-oyunu.git"
+  },
+  "bugs": {
+    "url": "https://github.com/utkuberkaykoc/beslenme-oyunu/issues"
+  },
+  "homepage": "https://github.com/utkuberkaykoc/beslenme-oyunu#readme",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "lint:fix": "next lint --fix",
+    "type-check": "tsc --noEmit",
+    "analyze": "ANALYZE=true npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "clean": "rm -rf .next out",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "next": "^14.0.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@next/bundle-analyzer": "^14.0.4",
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.0.4",
+    "prettier": "^3.1.0",
+    "typescript": "^5.3.0"
+  },
+  "browserslist": [
+    ">0.3%",
+    "not dead",
+    "not op_mini all"
+  ],
+  "prettier": {
+    "semi": true,
+    "trailingComma": "es5",
+    "singleQuote": true,
+    "printWidth": 80,
+    "tabWidth": 2
+  },
+  "eslintConfig": {
+    "extends": "next/core-web-vitals"
+  }
+}

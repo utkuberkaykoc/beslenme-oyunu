@@ -1,0 +1,79 @@
+[
+    {
+        "id": 1,
+        "name": "Kakao Kremalı Bisküvi",
+        "image": "./datas/5seviye/KakaoKremaliBiskuvi.webp",
+        "healthy": false,
+        "message": "Sakın! Yüksek şeker, trans yağ ve katkı maddeleri içerir, obezite ve kalp hastalıkları riskini artırabilir."
+    },
+    {
+        "id": 2,
+        "name": "Fındık Kremalı Gofret",
+        "image": "./datas/5seviye/FindikKremaliGofret.webp",
+        "healthy": false,
+        "message": "Hayır! Yüksek şeker ve doymuş yağ içerir, obezite ve kalp sağlığı sorunlarına yol açabilir."
+    },
+    {
+        "id": 3,
+        "name": "Havuç",
+        "image": "./datas/5seviye/Havuc.webp",
+        "healthy": true,
+        "message": "Evet! A vitamini ve beta-karoten içerir, göz sağlığını korur ve bağışıklığı güçlendirir."
+    },
+    {
+        "id": 4,
+        "name": "Noodle",
+        "image": "./datas/5seviye/Noodle.webp",
+        "healthy": false,
+        "message": "Uzak dur! Yüksek sodyum ve işlenmiş karbonhidrat içerir, uzun vadede tansiyon ve kilo sorunlarına yol açabilir."
+    },
+    {
+        "id": 5,
+        "name": "Ceviz",
+        "image": "./datas/5seviye/Ceviz.webp",
+        "healthy": true,
+        "message": "Süper! Omega-3 yağ asitleri içerir, beyin sağlığını destekler ve kalp dostudur."
+    },
+    {
+        "id": 6,
+        "name": "Süt",
+        "image": "./datas/5seviye/Sut.webp",
+        "healthy": true,
+        "message": "Çok iyi! Kalsiyum ve protein açısından zengindir, kemikleri güçlendirir ve kas gelişimini destekler."
+    },
+    {
+        "id": 7,
+        "name": "Çikolatalı Mısır ve Buğday Gevreği",
+        "image": "./datas/5seviye/CikolataliMisirVeBugdayGevregi.webp",
+        "healthy": false,
+        "message": "Sakın! Yüksek şeker, yapay aroma ve işlenmiş tahıl içerir; bu da obezite ve kan şekeri dengesizliğine yol açabilir."
+    },
+    {
+        "id": 8,
+        "name": "Fındıklı Kremalı Sandviç Bisküvi",
+        "image": "./datas/5seviye/FindikliKremaliSandvicBiskuvi.webp",
+        "healthy": false,
+        "message": "Hayır! Yüksek şeker, trans yağ ve katkı maddeleri içerir, obezite ve kalp hastalıkları riskini artırabilir."
+    },
+    {
+        "id": 9,
+        "name": "Kazandibi",
+        "image": "./datas/5seviye/Kazandibi.webp",
+        "healthy": false,
+        "message": "Ups..! Yüksek şeker ve doymuş yağ içerir, obezite ve diyabet riskini artırabilir."
+    },
+    {
+        "id": 10,
+        "name": "Kuru İncir",
+        "image": "./datas/5seviye/KuruIncir.webp",
+        "healthy": true,
+        "message": "Müthiş! Lif ve mineral açısından zengindir, sindirimi kolaylaştırır ve kemik sağlığını korur."
+    },
+    {
+        "id": 11,
+        "name": "Çiğ Köfte",
+        "image": "./datas/5seviye/CigKofte.webp",
+        "healthy": false,
+        "message": "Dur! Yüksek sodyum, koruyucu katkı maddeleri ve işlenmiş baharatlar içerir; tansiyon dengesizliği ve sindirim sorunlarına yol açabilir."
+    }
+]

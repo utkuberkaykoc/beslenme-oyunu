@@ -1,0 +1,100 @@
+[
+    {
+        "id": 1,
+        "name": "Ramazan Şerbeti",
+        "image": "./datas/8seviye/RamazanSerbeti.webp",
+        "healthy": false,
+        "message": "Uzak dur! Yüksek şeker içerir, kan şekerini hızlı yükseltir ve obezite riskini artırabilir."
+    },
+    {
+        "id": 2,
+        "name": "Erik",
+        "image": "./datas/8seviye/Erik.webp",
+        "healthy": true,
+        "message": "Bravo! Lif ve antioksidanlar açısından zengindir, sindirimi düzenler ve bağışıklığı güçlendirir."
+    },
+    {
+        "id": 3,
+        "name": "Yulaf Bar",
+        "image": "./datas/8seviye/YulafBar.webp",
+        "healthy": true,
+        "message": "Harika! Lif ve sağlıklı karbonhidratlar içerir, kan şekerini dengeler ve enerji verir."
+    },
+    {
+        "id": 4,
+        "name": "Maden Suyu",
+        "image": "./datas/8seviye/MadenSuyu.webp",
+        "healthy": true,
+        "message": "Muhteşem! Mineraller açısından zengindir, sindirimi düzenler ve hidrasyonu artırır."
+    },
+    {
+        "id": 5,
+        "name": "Pişmiş Piliç Yaprak Döner",
+        "image": "./datas/8seviye/PismisPilicYaprakDoner.webp",
+        "healthy": false,
+        "message": "Hayır! Koruyucu maddeler ve yüksek sodyum içerir, tansiyon ve sindirim sorunlarına yol açabilir."
+    },
+    {
+        "id": 6,
+        "name": "Badem Sütü",
+        "image": "./datas/8seviye/BademSutu.webp",
+        "healthy": true,
+        "message": "Akıllı Seçim! Kalsiyum ve E vitamini içerir, kemik sağlığını destekler ve cildi korur."
+    },
+    {
+        "id": 7,
+        "name": "Tam Buğday Ekmeği",
+        "image": "./datas/8seviye/TamBugdayEkmek.webp",
+        "healthy": true,
+        "message": "Evet! Lif ve B vitaminleri açısından zengindir, sindirimi kolaylaştırır ve enerji verir."
+    },
+    {
+        "id": 8,
+        "name": "Balık",
+        "image": "./datas/8seviye/Balik.webp",
+        "healthy": true,
+        "message": "Müthiş! Omega-3 yağ asitleri içerir, beyin sağlığını destekler ve kalp dostudur."
+    },
+    {
+        "id": 9,
+        "name": "Çilekli Süt",
+        "image": "./datas/8seviye/CilekliSut.webp",
+        "healthy": false,
+        "message": "Sakın! Eklenmiş şeker ve yapay aromalar içerir, obezite ve diyabet riskini artırabilir."
+    },
+    {
+        "id": 10,
+        "name": "Karışık Kuruyemişli Bar",
+        "image": "./datas/8seviye/KarisikKuruyemisliBar.webp",
+        "healthy": true,
+        "message": "Çok iyi! Kas onarımını hızlandırır, enerji verir ve tok tutar."
+    },
+    {
+        "id": 11,
+        "name": "Ihlamur",
+        "image": "./datas/8seviye/Ihlamur.webp",
+        "healthy": true,
+        "message": "Süper! Bağışıklığı destekler, boğazı yumuşatır."
+    },
+    {
+        "id": 12,
+        "name": "Mayonez",
+        "image": "./datas/8seviye/Mayonez.webp",
+        "healthy": false,
+        "message": "Dikkat! Trans yağ ve katkı maddeleri içerir, kalp sağlığını bozar ve kilo alımına neden olabilir."
+    },
+    {
+        "id": 13,
+        "name": "Sürpriz Yumurta",
+        "image": "./datas/8seviye/SurprizYumurta.webp",
+        "healthy": false,
+        "message": "Tüketme! Yüksek şeker ve doymuş yağ içerir, obezite, diş çürümesi ve dikkat dağınıklığına yol açabilir."
+    },
+    {
+        "id": 14,
+        "name": "Siyah Zeytin",
+        "image": "./datas/8seviye/SiyahZeytin.webp",
+        "healthy": true,
+        "message": "Tebrikler! Kalp dostu sağlıklı yağlar, demir ve antioksidanlar içerir, bağışıklığı güçlendirir ve enerji verir!"
+    }
+]

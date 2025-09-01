@@ -1,0 +1,100 @@
+[
+    {
+        "id": 1,
+        "name": "Meyveli Maden Suyu",
+        "image": "./datas/7seviye/MeyveliMadenSuyu.webp",
+        "healthy": false,
+        "message": "Hayır! Yapay tatlandırıcılar ve renklendiriciler içerir, bağırsak sağlığını olumsuz etkileyebilir."
+    },
+    {
+        "id": 2,
+        "name": "Lor Peyniri",
+        "image": "./datas/7seviye/LorPeyniri.webp",
+        "healthy": true,
+        "message": "Süper! Protein ve kalsiyum açısından zengindir, kas gelişimini destekler ve kemikleri güçlendirir."
+    },
+    {
+        "id": 3,
+        "name": "Dondurulmuş Pizza",
+        "image": "./datas/7seviye/DondurulmusPizza.webp",
+        "healthy": false,
+        "message": "Sakın! Yüksek oranda işlenmiş et, trans yağ ve sodyum içerir; obezite, kalp hastalıkları ve tansiyon riskini artırır."
+    },
+    {
+        "id": 4,
+        "name": "3'ü 1 Arada Kahve",
+        "image": "./datas/7seviye/UcuBirAradaKahve.webp",
+        "healthy": false,
+        "message": "Tüketme! Yapay tatlandırıcılar ve katkı maddeleri içerir, metabolizma ve kalp sağlığını olumsuz etkileyebilir."
+    },
+    {
+        "id": 5,
+        "name": "Tahin",
+        "image": "./datas/7seviye/Tahin.webp",
+        "healthy": true,
+        "message": "Çok iyi! Kalsiyum ve sağlıklı yağlar içerir, kemikleri güçlendirir ve enerji verir."
+    },
+    {
+        "id": 6,
+        "name": "Süt Dilimi",
+        "image": "./datas/7seviye/SutDilimi.webp",
+        "healthy": false,
+        "message": "Uzak dur! Yüksek şeker ve doymuş yağ içerir, obezite ve diyabet riskini artırabilir."
+    },
+    {
+        "id": 7,
+        "name": "Sosis",
+        "image": "./datas/7seviye/Sosis.webp",
+        "healthy": false,
+        "message": "Dur! İşlenmiş et, trans yağ ve koruyucular içerir, kalp sağlığını olumsuz etkileyebilir."
+    },
+    {
+        "id": 8,
+        "name": "Ketçap",
+        "image": "./datas/7seviye/Ketcap.webp",
+        "healthy": false,
+        "message": "Dikkat! Yüksek şeker ve tuz içerir, kan şekeri dengesizliğine ve hipertansiyona neden olabilir."
+    },
+    {
+        "id": 9,
+        "name": "Çikolatalı Pasta",
+        "image": "./datas/7seviye/CikolataliPasta.webp",
+        "healthy": false,
+        "message": "Ups..! Yüksek şeker ve doymuş yağ içerir, obezite ve diyabet riskini artırabilir."
+    },
+    {
+        "id": 10,
+        "name": "Tereyağı",
+        "image": "./datas/7seviye/Tereyagi.webp",
+        "healthy": true,
+        "message": "Süper! A, D, E ve K vitaminleri içerir, kemik sağlığını destekler ve enerji verir."
+    },
+    {
+        "id": 11,
+        "name": "Yeşil Zeytin",
+        "image": "./datas/7seviye/YesilZeytin.webp",
+        "healthy": true,
+        "message": "Tebrikler! Lif ve antioksidanlar açısından zengindir, sindirimi düzenler ve bağışıklığı güçlendirir."
+    },
+    {
+        "id": 12,
+        "name": "Salam",
+        "image": "./datas/7seviye/Salam.webp",
+        "healthy": false,
+        "message": "Tüketme! İşlenmiş et ve koruyucu maddeler içerir, kalp hastalıkları ve kanser riskini artırabilir."
+    },
+    {
+        "id": 13,
+        "name": "Marshmallow",
+        "image": "./datas/7seviye/Marshmallow.webp",
+        "healthy": false,
+        "message": "Sakın! Yüksek şeker ve yapay renklendiriciler içerir, diş çürümesine ve obeziteye neden olabilir."
+    },
+    {
+        "id": 14,
+        "name": "Mısır ve Pirinç Patlağı",
+        "image": "./datas/7seviye/MisirVePirincPatlagi.webp",
+        "healthy": false,
+        "message": "Uzak dur! Yüksek şeker ve katkı maddeleri içerir, kan şekerini hızla yükseltir ve uzun vadede insülin direncine yol açabilir."
+    }
+]

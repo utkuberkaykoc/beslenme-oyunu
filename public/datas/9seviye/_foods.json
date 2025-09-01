@@ -1,0 +1,121 @@
+[
+    {
+        "id": 1,
+        "name": "Meyve Suyu",
+        "image": "./datas/9seviye/MeyveSuyu.webp",
+        "healthy": false,
+        "message": "Ups..! Yüksek şeker içerir, kan şekerini hızlı yükseltir ve obezite riskini artırabilir."
+    },
+    {
+        "id": 2,
+        "name": "Kefir",
+        "image": "./datas/9seviye/Kefir.webp",
+        "healthy": true,
+        "message": "Çok iyi! Probiyotikler açısından zengindir, bağırsak sağlığını korur ve bağışıklığı güçlendirir."
+    },
+    {
+        "id": 3,
+        "name": "Oralet",
+        "image": "./datas/9seviye/Oralet.webp",
+        "healthy": false,
+        "message": "Dur! Yapay tatlandırıcılar ve katkı maddeleri içerir, metabolizma ve bağırsak sağlığını olumsuz etkileyebilir."
+    },
+    {
+        "id": 4,
+        "name": "Çilekli Sürme Peynir",
+        "image": "./datas/9seviye/CilekliSurmePeynir.webp",
+        "healthy": false,
+        "message": "Hayır! Yapay aromalar ve şeker içerir, kan şekeri dengesizliğine ve kilo alımına neden olabilir."
+    },
+    {
+        "id": 5,
+        "name": "Karabuğday Patlağı",
+        "image": "./datas/9seviye/KarabugdayPatlagi.webp",
+        "healthy": true,
+        "message": "Harika! Glutensiz ve lif açısından zengindir, sindirimi düzenler ve tokluk hissi sağlar."
+    },
+    {
+        "id": 6,
+        "name": "Nugget",
+        "image": "./datas/9seviye/Nugget.webp",
+        "healthy": false,
+        "message": "Tüketme! İşlenmiş et ve trans yağ içerir, kalp sağlığını olumsuz etkileyebilir."
+    },
+    {
+        "id": 7,
+        "name": "Ciğer",
+        "image": "./datas/9seviye/Ciger.webp",
+        "healthy": true,
+        "message": "Süper! Demir, B12 vitamini ve protein deposudur, kansızlığı önler, enerji verir ve bağışıklığı güçlendirir."
+    },
+    {
+        "id": 8,
+        "name": "Hazır Çorba",
+        "image": "./datas/9seviye/HazirCorba.webp",
+        "healthy": false,
+        "message": "Sakın! Yüksek sodyum ve katkı maddeleri içerir, tansiyon ve böbrek sorunlarına neden olabilir."
+    },
+    {
+        "id": 9,
+        "name": "Pekmez",
+        "image": "./datas/9seviye/Pekmez.webp",
+        "healthy": true,
+        "message": "Tebrikler! Demir ve mineral açısından zengindir, kansızlığı önler ve enerji sağlar."
+    },
+    {
+        "id": 10,
+        "name": "Yulaf Topları",
+        "image": "./datas/9seviye/YulafToplari.webp",
+        "healthy": true,
+        "message": "Akıllı seçim! Lif ve protein açısından zengindir, enerji verir ve tokluk hissi sağlar."
+    },
+    {
+        "id": 11,
+        "name": "Dondurulmuş Patates",
+        "image": "./datas/9seviye/DondurulmusPatates.webp",
+        "healthy": false,
+        "message": "Dikkat! Trans yağ ve yüksek sodyum içerir, kalp hastalıkları ve tansiyon riskini artırabilir."
+    },
+    {
+        "id": 12,
+        "name": "Meyveli Yoğurt",
+        "image": "./datas/9seviye/MeyveliYogurt.webp",
+        "healthy": false,
+        "message": "Dur! Eklenmiş şeker ve yapay aromalar içerir, obezite ve diyabet riskini artırabilir."
+    },
+    {
+        "id": 13,
+        "name": "Ezine Peyniri",
+        "image": "./datas/9seviye/EzinePeyniri.webp",
+        "healthy": true,
+        "message": "Muhteşem! Kalsiyum ve probiyotikler içerir, bağırsak sağlığını destekler ve kemikleri korur."
+    },
+    {
+        "id": 14,
+        "name": "Milkshake",
+        "image": "./datas/9seviye/Milkshake.webp",
+        "healthy": false,
+        "message": "Uzak Dur! Yüksek şeker ve doymuş yağ içerir, obezite ve kalp sağlığı sorunlarına neden olabilir."
+    },
+    {
+        "id": 15,
+        "name": "Hazır Salep",
+        "image": "./datas/9seviye/HazirSalep.webp",
+        "healthy": false,
+        "message": "Hayır! Yapay aromalar ve şeker içerir, kan şekeri dengesizliğine neden olabilir."
+    },
+    {
+        "id": 16,
+        "name": "Yer Fıstığı Ezmeli Meyve Topu",
+        "image": "./datas/9seviye/YerFistigiEzmeliMeyveTopu.webp",
+        "healthy": true,
+        "message": "Evet! Protein, sağlıklı yağlar ve vitaminler içerir, enerji verir ve tok tutar!"
+    },
+    {
+        "id": 17,
+        "name": "Meyve Aromalı Şeker",
+        "image": "./datas/9seviye/MeyveAromaliSeker.webp",
+        "healthy": false,
+        "message": "Sakın! Yüksek şeker ve yapay katkı maddeleri içerir, diş çürümesine, obeziteye ve kan şekeri dengesizliğine yol açabilir."
+    }
+]

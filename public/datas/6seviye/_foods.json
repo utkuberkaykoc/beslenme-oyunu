@@ -1,0 +1,93 @@
+[
+    {
+        "id": 1,
+        "name": "Biber",
+        "image": "./datas/6seviye/Biber.webp",
+        "healthy": true,
+        "message": "Akıllı seçim! C vitamini ve antioksidanlar açısından zengindir, bağışıklığı güçlendirir ve cilt sağlığını korur."
+    },
+    {
+        "id": 2,
+        "name": "Çikolatalı Sos",
+        "image": "./datas/6seviye/CikolataliSos.webp",
+        "healthy": false,
+        "message": "Tüketme! Yüksek şeker ve yağ içerir, obezite ve diyabet riskini artırabilir."
+    },
+    {
+        "id": 3,
+        "name": "Hazır Limonata",
+        "image": "./datas/6seviye/HazirLimonata.webp",
+        "healthy": false,
+        "message": "Uzak dur! Yapay tatlandırıcılar ve renklendiriciler içerir, metabolizma ve bağırsak sağlığını olumsuz etkileyebilir."
+    },
+    {
+        "id": 4,
+        "name": "Kuşbaşı Et",
+        "image": "./datas/6seviye/KusbasiEt.webp",
+        "healthy": true,
+        "message": "Tebrikler! Yüksek kaliteli protein içerir, demir eksikliğini önler ve kas sağlığını destekler."
+    },
+    {
+        "id": 5,
+        "name": "Sade Patates Cipsi",
+        "image": "./datas/6seviye/SadePatatesCipsi.webp",
+        "healthy": false,
+        "message": "Sakın! Aşırı tuz ve yağ içerir, yüksek tansiyon ve kalp hastalıkları riskini artırabilir."
+    },
+    {
+        "id": 6,
+        "name": "Çiğ Badem",
+        "image": "./datas/6seviye/CigBadem.webp",
+        "healthy": true,
+        "message": "Muhteşem! Sağlıklı yağlar ve E vitamini içerir, cilt sağlığını korur ve enerji verir."
+    },
+    {
+        "id": 7,
+        "name": "Bal",
+        "image": "./datas/6seviye/Bal.webp",
+        "healthy": true,
+        "message": "Bravo! Antioksidanlar ve doğal şeker içerir, bağışıklığı güçlendirir ve enerji sağlar."
+    },
+    {
+        "id": 8,
+        "name": "Çikolatalı Kek",
+        "image": "./datas/6seviye/CikolataliKek.webp",
+        "healthy": false,
+        "message": "Dikkat! İşlenmiş şeker ve doymuş yağ içerir, kan şekeri dengesizliğine ve kilo alımına neden olabilir."
+    },
+    {
+        "id": 9,
+        "name": "Kiraz",
+        "image": "./datas/6seviye/Kiraz.webp",
+        "healthy": true,
+        "message": "Harika! Antioksidanlar ve lif içerir, iltihaplanmayı azaltır ve uyku kalitesini artırır."
+    },
+    {
+        "id": 10,
+        "name": "Yulaf Ezmesi",
+        "image": "./datas/6seviye/YulafEzmesi.webp",
+        "healthy": true,
+        "message": "Evet! Lif ve protein içerir, tokluk hissi sağlar ve sindirimi düzenler."
+    },
+    {
+        "id": 11,
+        "name": "Papatya Çayı",
+        "image": "./datas/6seviye/PapatyaCayi.webp",
+        "healthy": true,
+        "message": "Müthiş! Rahatlatır, uykuya yardımcı olur, sindirimi düzenler."
+    },
+    {
+        "id": 12,
+        "name": "Fındıklı Kakaolu Kek",
+        "image": "./datas/6seviye/FindikliKakaoluKek.webp",
+        "healthy": false,
+        "message": "Dur! İşlenmiş şeker ve doymuş yağ içerir, kan şekeri dengesizliğine ve kilo alımına neden olabilir."
+    },
+    {
+        "id": 13,
+        "name": "Şekerli Sakız",
+        "image": "./datas/6seviye/SekerliSakiz.webp",
+        "healthy": false,
+        "message": "Ups..! Yüksek şeker ve yapay katkı maddeleri içerir, diş çürümesine ve bağırsak dengesizliğine yol açar."
+    }
+]

@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "name": "Fanta",
+        "image": "./datas/3seviye/Fanta.webp",
+        "healthy": false,
+        "message": "Uzak dur! Yüksek şeker ve yapay renklendiriciler içerir, diş çürümesine ve obeziteye neden olabilir."
+    },
+    {
+        "id": 2,
+        "name": "Dubai Çikolatası",
+        "image": "./datas/3seviye/DubaiCikolatasi.webp",
+        "healthy": false,
+        "message": "Dikkat! Yüksek şeker ve doymuş yağ içerir, kilo alımına ve kalp sağlığı sorunlarına yol açabilir."
+    },
+    {
+        "id": 3,
+        "name": "Çilek",
+        "image": "./datas/3seviye/Cilek.webp",
+        "healthy": true,
+        "message": "Akıllı seçim! C vitamini ve antioksidanlar içerir, cilt sağlığını korur ve bağışıklığı destekler."
+    },
+    {
+        "id": 4,
+        "name": "Ayran",
+        "image": "./datas/3seviye/Ayran.webp",
+        "healthy": true,
+        "message": "Tebrikler! Protein ve probiyotikler açısından zengindir, sindirimi düzenler ve hidrasyon sağlar."
+    },
+    {
+        "id": 5,
+        "name": "Dondurma",
+        "image": "./datas/3seviye/Dondurma.webp",
+        "healthy": false,
+        "message": "Dikkat! Yüksek şeker ve doymuş yağ içerir, kilo alımına ve kan şekeri dengesizliğine neden olabilir."
+    },
+    {
+        "id": 6,
+        "name": "Salatalık",
+        "image": "./datas/3seviye/Salatalik.webp",
+        "healthy": true,
+        "message": "Müthiş! Su içeriği yüksektir, vücudu nemlendirir ve sindirimi kolaylaştırır."
+    },
+    {
+        "id": 7,
+        "name": "Sade Sakız",
+        "image": "./datas/3seviye/SadeSakiz.webp",
+        "healthy": true,
+        "message": "Süper! Tükürük üretimini artırır, diş sağlığını korur ve sindirimi kolaylaştırır."
+    },
+    {
+        "id": 8,
+        "name": "Çiğ Fındık",
+        "image": "./datas/3seviye/CigFindik.webp",
+        "healthy": true,
+        "message": "Bravo! Antioksidanlar ve sağlıklı yağlar içerir, kalp sağlığını destekler ve tokluk hissi sağlar."
+    }
+]

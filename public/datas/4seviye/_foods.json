@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": "Çikolatalı Gofret",
+        "image": "./datas/4seviye/CikolataliGofret.webp",
+        "healthy": false,
+        "message": "Ups..! Yüksek şeker ve doymuş yağ içerir, kilo alımına ve kalp sağlığı sorunlarına yol açabilir."
+    },
+    {
+        "id": 2,
+        "name": "Kutu Dondurma",
+        "image": "./datas/4seviye/KutuDondurma.webp",
+        "healthy": false,
+        "message": "Dikkat! Yüksek şeker ve doymuş yağ içerir, kilo alımına ve kan şekeri dengesizliğine neden olabilir."
+    },
+    {
+        "id": 3,
+        "name": "Marul",
+        "image": "./datas/4seviye/Marul.webp",
+        "healthy": true,
+        "message": "Evet! Su içeriği yüksektir, vücudu nemlendirir ve sindirimi kolaylaştırır."
+    },
+    {
+        "id": 4,
+        "name": "Yoğurt",
+        "image": "./datas/4seviye/Yogurt.webp",
+        "healthy": true,
+        "message": "Çok iyi! Probiyotikler içerir, bağırsak sağlığını korur ve bağışıklığı güçlendirir."
+    },
+    {
+        "id": 5,
+        "name": "Kraker",
+        "image": "./datas/4seviye/Kraker.webp",
+        "healthy": false,
+        "message": "Dur! Yüksek tuz, işlenmiş karbonhidrat ve katkı maddeleri içerir; tansiyon, sindirim sorunları ve kilo alımına neden olabilir."
+    },
+    {
+        "id": 6,
+        "name": "Muz",
+        "image": "./datas/4seviye/Muz.webp",
+        "healthy": true,
+        "message": "Tebrikler! Potasyum ve lif içerir, kalp sağlığını destekler ve enerji verir."
+    },
+    {
+        "id": 7,
+        "name": "Kuru Üzüm",
+        "image": "./datas/4seviye/KuruUzum.webp",
+        "healthy": true,
+        "message": "Harika! Demir ve potasyum açısından zengindir, enerji verir ve kemik sağlığını korur."
+    },
+    {
+        "id": 8,
+        "name": "Kıyma",
+        "image": "./datas/4seviye/Kiyma.webp",
+        "healthy": true,
+        "message": "Akıllı Seçim! Protein ve demir içerir, kas gelişimini destekler ve enerji verir."
+    },
+    {
+        "id": 9,
+        "name": "Kuru Fasulye",
+        "image": "./datas/4seviye/KuruFasulye.webp",
+        "healthy": true,
+        "message": "Muhteşem! Demir ve protein açısından zengindir, enerji verir ve kas sağlığını destekler."
+    },
+    {
+        "id": 10,
+        "name": "Puding",
+        "image": "./datas/4seviye/Puding.webp",
+        "healthy": false,
+        "message": "Tüketme! Yapay tatlandırıcılar ve renklendiriciler içerir, metabolizma ve bağırsak sağlığını olumsuz etkileyebilir."
+    }
+]

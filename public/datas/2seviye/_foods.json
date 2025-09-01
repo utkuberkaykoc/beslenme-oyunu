@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "name": "Vişne Aromalı İçecek",
+        "image": "./datas/2seviye/VisneAromaliIcecek.webp",
+        "healthy": false,
+        "message": "Ups..! Yüksek şeker içerir, kan şekerini hızlı yükseltir ve obezite riskini artırabilir."
+    },
+    {
+        "id": 2,
+        "name": "Çikolata Kaplamalı Bisküvi",
+        "image": "./datas/2seviye/CikolataKaplamaliBiskuvi.webp",
+        "healthy": false,
+        "message": "Dur! Yüksek şeker, trans yağ ve katkı maddeleri içerir, obezite ve kalp hastalıkları riskini artırabilir."
+    },
+    {
+        "id": 3,
+        "name": "Baharatlı Çubuk Kraker",
+        "image": "./datas/2seviye/BaharatliCubukKraker.webp",
+        "healthy": false,
+        "message": "Hayır! Yüksek tuz ve katkı maddeleri içerir, tansiyon ve sindirim sorunlarına yol açabilir."
+    },
+    {
+        "id": 4,
+        "name": "Yumurta",
+        "image": "./datas/2seviye/Yumurta.webp",
+        "healthy": true,
+        "message": "Evet! Yüksek kaliteli protein içerir, kas gelişimini destekler ve tokluk hissi sağlar."
+    },
+    {
+        "id": 5,
+        "name": "Çikolata",
+        "image": "./datas/2seviye/Cikolata.webp",
+        "healthy": false,
+        "message": "Sakın! Yüksek şeker ve palm yağı içerir, obezite ve diyabet riskini artırabilir."
+    },
+    {
+        "id": 6,
+        "name": "Domates",
+        "image": "./datas/2seviye/Domates.webp",
+        "healthy": true,
+        "message": "Harika! Likopen içerir, kalp sağlığını destekler ve cildi korur."
+    },
+    {
+        "id": 7,
+        "name": "Su",
+        "image": "./datas/2seviye/Su.webp",
+        "healthy": true,
+        "message": "Muhteşem! Vücudu nemlendirir, toksinleri atar ve metabolizmayı hızlandırır."
+    }
+]

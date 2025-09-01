@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "Brokoli",
+        "image": "./datas/1seviye/Brokoli.webp",
+        "healthy": true,
+        "message": "Süper! Lif ve antioksidanlar açısından zengindir, bağışıklık sistemini güçlendirir."
+    },
+    {
+        "id": 2,
+        "name": "Tavuk",
+        "image": "./datas/1seviye/Tavuk.webp",
+        "healthy": true,
+        "message": "Çok iyi! Yüksek kaliteli protein içerir ve kas gelişimini destekler."
+    },
+    {
+        "id": 3,
+        "name": "Kuru Kayısı",
+        "image": "./datas/1seviye/KuruKayisi.webp",
+        "healthy": true,
+        "message": "Bravo! Lif ve A vitamini içerir, sindirimi düzenler ve göz sağlığını destekler."
+    },
+    {
+        "id": 4,
+        "name": "Kola",
+        "image": "./datas/1seviye/Kola.webp",
+        "healthy": false,
+        "message": "Tüketme! Yüksek şeker ve asit içerir, diş çürümesine ve obeziteye neden olabilir."
+    },
+    {
+        "id": 5,
+        "name": "Ispanak",
+        "image": "./datas/1seviye/Ispanak.webp",
+        "healthy": true,
+        "message": "Harika! Demir ve C vitamini içerir, kansızlığı önler ve bağışıklığı güçlendirir."
+    }
+]
